@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.cache/
+.DS_Store
+/results/
+/gie/results/
